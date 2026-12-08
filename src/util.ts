@@ -1,5 +1,5 @@
 export type Lang = 'ja' | 'en'
-export let lang: Lang = (localStorage.getItem('cp-lang') as Lang) || (navigator.language.startsWith('ja') ? 'ja' : 'en')
+export let lang: Lang = (localStorage.getItem('cp-lang') as Lang) || 'en'
 export function setLang(l: Lang) { lang = l; localStorage.setItem('cp-lang', l) }
 export const L = (ja: string, en: string) => (lang === 'ja' ? ja : en)
 export const esc = (s: string) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!))

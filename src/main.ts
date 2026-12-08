@@ -85,7 +85,7 @@ const app = document.getElementById('app')!
 function render() {
   const t = TABS.find(x => x.id === tab) || TABS[0]
   document.documentElement.lang = lang; document.documentElement.classList.toggle('big', big)
-  document.title = L('教室プリント工房 / Classroom Printables', 'Classroom Printables / 教室プリント工房')
+  document.title = L('教室プリント工房 / Classroom Printables', 'Classroom Printables')
   app.innerHTML = `<div class="ui"><header><h1>🖨️ ${L('教室プリント工房', 'Classroom Printables')}</h1>
     <div class="top"><button id="lang">${lang === 'ja' ? 'English' : '日本語'}</button><button id="big" aria-pressed="${big}">${L('大きい文字', 'Large text')}</button></div></header>
     <p class="lede">${L('ことばさがし・クロスワード・めいろ・ビンゴなど、授業や家で使えるプリントをA4で作れます。ネット不要・無料。', 'Make word searches, crosswords, mazes, bingo cards and more, ready to print on A4. Free, and works offline.')}</p>
